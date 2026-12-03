@@ -258,6 +258,9 @@ function loop(ts) {
     }
   }
   draw();
+  // endGame() pudo ejecutarse dentro de este frame (lockPiece -> spawn): su
+  // cancelAnimationFrame no frena el frame en curso, así que no reprogramar.
+  if (gameOver) return;
   animId = requestAnimationFrame(loop);
 }
 
