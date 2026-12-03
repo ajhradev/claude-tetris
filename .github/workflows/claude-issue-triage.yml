@@ -52,7 +52,14 @@ jobs:
                actualízalo con `gh issue comment ${{ github.event.issue.number }} --edit-last --create-if-none --body "..."`;
                si no, créalo con el mismo comando.
 
-            Formato del comentario (en español, conciso, Markdown):
+            El comentario DEBE estar en Markdown válido que GitHub renderice correctamente (GitHub Flavored Markdown):
+            - Usa encabezados (##, ###), listas con `-` o `1.`, **negritas**, `código inline` y bloques de código
+              con triple backtick y lenguaje (```js).
+            - Referencia código como `game.js:función` o con rutas en backticks.
+            - Pasa el cuerpo con un heredoc (`--body-file -` o `--body "$(cat <<'EOF' ... EOF)"`) para que los
+              saltos de línea y backticks no se rompan; no uses `\n` literales ni HTML innecesario.
+
+            Formato del comentario (en español, conciso):
 
             <!-- claude-triage -->
             ## 🤖 Diagnóstico automático
