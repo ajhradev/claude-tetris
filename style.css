@@ -61,13 +61,21 @@ body {
   align-items: center;
 }
 
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-bottom: 18px;
+}
+
 .title {
   font-size: 32px;
   font-weight: 800;
   letter-spacing: 8px;
   text-indent: 8px;
   color: var(--accent);
-  margin-bottom: 18px;
 }
 
 .wrapper {
@@ -208,7 +216,6 @@ kbd {
 
 /* ---- Toggle de tema ---- */
 .theme-toggle {
-  align-self: flex-start;
   background: var(--canvas-bg);
   color: var(--text);
   border: 1px solid var(--border);
